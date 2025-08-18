@@ -1,13 +1,6 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Enum.java to edit this template
- */
 package com.mycompany.pong;
 
-/**
- *
- * @author abderrahim
- */
 public enum GameState {
-     MENU, PLAYING, PAUSED, GAME_OVER;
+    MENU, PLAYING, PAUSED, GAME_OVER
 }
+
